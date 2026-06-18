@@ -1,0 +1,38 @@
+Package: CircSim
+Type: Package
+Title: Stochastic and Deterministic Simulation of the Relogio Circadian Clock
+Version: 0.1.0
+Authors@R:
+    person("Vadim", "Vasilyev", email = "vadim.vasilyev@warwick.ac.uk",
+           role = c("aut", "cre"))
+Description: Tools for simulating the 19-species mammalian circadian
+    transcription-translation feedback loop of Relogio et al. (2011). Provides
+    deterministic ODE integration via 'deSolve' and exact / tau-leaping
+    stochastic simulation via 'adaptivetau', a synthetic-dataset generator that
+    mixes individuals of differing clock quality, period estimation by cosinor
+    fitting, and helpers for preparing simulated trajectories for downstream
+    circadian phase analysis.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends:
+    R (>= 3.5.0)
+Imports:
+    deSolve,
+    adaptivetau,
+    cosinor,
+    cosinor2,
+    dplyr,
+    tidyr,
+    tidyselect,
+    ggplot2,
+    stats
+Suggests:
+    testthat (>= 3.0.0)
+Roxygen: list(markdown = TRUE)
+Config/testthat/edition: 3
+URL: https://github.com/VadimVasilyev1994/CircSim
+BugReports: https://github.com/VadimVasilyev1994/CircSim/issues
+References: Relogio A, Westermark PO, Wallach T, Schellenberg K, Kramer A,
+    Herzel H (2011). "Tuning the mammalian circadian clock: robust synergy of
+    two loops." PLoS Computational Biology, 7(12), e1002309.
+Config/roxygen2/version: 8.0.0
