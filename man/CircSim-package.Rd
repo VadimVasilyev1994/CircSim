@@ -32,8 +32,8 @@ Relogio A, Westermark PO, Wallach T, Schellenberg K, Kramer A, Herzel H
 \seealso{
 Useful links:
 \itemize{
-  \item \url{https://github.com/vvasilyev/CircSim}
-  \item Report bugs at \url{https://github.com/vvasilyev/CircSim/issues}
+  \item \url{https://github.com/VadimVasilyev1994/CircSim}
+  \item Report bugs at \url{https://github.com/VadimVasilyev1994/CircSim/issues}
 }
 
 }

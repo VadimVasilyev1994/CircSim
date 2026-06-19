@@ -2,8 +2,13 @@
 
 export(estimate_period)
 export(generate_synthetic_dataset)
+export(plot_det_vs_stoch)
 export(plot_dy1_distribution)
+export(plot_period_scan)
+export(plot_phase_portrait)
+export(plot_quality_comparison)
 export(plot_simulation)
+export(plot_trajectory)
 export(prepare_tt_data)
 export(relogio_initial_state)
 export(relogio_ode)
